@@ -1,30 +1,30 @@
 {
   "ch1_cosmic_whatif": {
-    "updated": "2026-11-23",
-    "videos": 56,
-    "median_views": 24.5,
+    "updated": "2026-11-30",
+    "videos": 68,
+    "median_views": 27.0,
     "best": {
       "title": "The Light Speed Journey That Stopps Time",
       "views": 881
     },
     "winners": [
       "The Light Speed Journey That Stopps Time",
-      "Andromeda Is Secretly Already Colliding With Us",
-      "Saturn's Ring Is Made of Alien Ocean Water",
-      "The Zombie Pulsar That Vaporizes Stars",
-      "The Sunless Planet That Radiates Ghost Light"
+      "What Happens If Jupiter Disappears?",
+      "This Moon Should Not Exist",
+      "The Speeding Star That Escaped Galactic Death",
+      "Andromeda Is Secretly Already Colliding With Us"
     ],
     "losers": [
       "This Phantom Force Should Not Exist",
+      "The Sun Is Secretly Shutting Down Forever",
       "The Star That Vanished Without an Explosion",
       "Earth's Core Is Secretly Younger Than Its Crust",
-      "Our Universe Is Secretly Inside A Black Hole",
-      "The Invisible Doorway That Could Destroy Earth"
+      "Our Universe Is Secretly Inside A Black Hole"
     ],
     "by_length": {
       "short": {
-        "videos": 37,
-        "median_views": 22
+        "videos": 49,
+        "median_views": 25
       },
       "long": {
         "videos": 19,
@@ -33,19 +33,19 @@
     }
   },
   "ch2_dark_history": {
-    "updated": "2026-11-23",
-    "videos": 56,
-    "median_views": 13.5,
+    "updated": "2026-11-30",
+    "videos": 68,
+    "median_views": 19.0,
     "best": {
-      "title": "Why Nobody Can Explain the Kailasa Temple",
-      "views": 218
+      "title": "The King That Vanished in 2004 BC",
+      "views": 299
     },
     "winners": [
+      "The King That Vanished in 2004 BC",
+      "The Impossible 500 Skeletons of Roopkund",
       "Why Nobody Can Explain the Kailasa Temple",
       "The 8 Explorers That Vanished in 1848",
-      "The Impossible 70-Ton Boxes of Saqqara",
-      "The Ghost Ship That Sailed Alone for 38 Years",
-      "The Forbidden Fleet That Vanished in 1307"
+      "The Impossible 70-Ton Boxes of Saqqara"
     ],
     "losers": [
       "The Empire That Vanished Overnight",
@@ -56,19 +56,19 @@
     ],
     "by_length": {
       "short": {
-        "videos": 28,
-        "median_views": 11.0
+        "videos": 37,
+        "median_views": 16
       },
       "long": {
-        "videos": 28,
-        "median_views": 18.5
+        "videos": 31,
+        "median_views": 19
       }
     }
   },
   "ch3_dark_psychology": {
-    "updated": "2026-11-23",
-    "videos": 53,
-    "median_views": 73,
+    "updated": "2026-11-30",
+    "videos": 65,
+    "median_views": 80,
     "best": {
       "title": "Why Fleeing Awkward Tension Destroys Your Respect",
       "views": 1065
@@ -84,20 +84,20 @@
       "Why Constant Nodding Makes People Lose Respect For You",
       "Why Mirroring Your Partner Destroys Real Attraction",
       "Why Answering Personal Questions Destroys Respect",
-      "Why Mirroring Someone Makes You Lose Authority",
-      "Why Seeking Company When Lonely Destroys Respect"
+      "Why Random Numbers Make You Overpay",
+      "Why Mirroring Someone Makes You Lose Authority"
     ],
     "by_length": {
       "long": {
-        "videos": 53,
-        "median_views": 73
+        "videos": 65,
+        "median_views": 80
       }
     }
   },
   "ch4_epic_mythology": {
-    "updated": "2026-11-23",
-    "videos": 53,
-    "median_views": 31,
+    "updated": "2026-11-30",
+    "videos": 66,
+    "median_views": 28.0,
     "best": {
       "title": "The God Who Orchestrated His Own Death",
       "views": 1283
@@ -110,49 +110,49 @@
       "Apophis Never Forgave Ra"
     ],
     "losers": [
+      "How Freya Lost Her Sacred Collar",
       "When Hermes Met Tiamat In The Void",
-      "The Darkest Prophecy Ever Told About Prince Yamato Takeru",
-      "Loki Was Not What The Myths Say",
-      "The God Who Demanded a Princess",
-      "The Real Reason Ra Demands Your Shattered Memories"
+      "Poseidon Never Forgave Zeus",
+      "When Hera Met The Titan Traitors",
+      "The Darkest Prophecy Ever Told About Prince Yamato Takeru"
     ],
     "by_length": {
       "short": {
-        "videos": 10,
-        "median_views": 19.5
+        "videos": 13,
+        "median_views": 18
       },
       "long": {
-        "videos": 43,
-        "median_views": 43
+        "videos": 53,
+        "median_views": 30
       }
     }
   },
   "ch5_midnight_horror": {
-    "updated": "2026-11-23",
-    "videos": 54,
+    "updated": "2026-11-30",
+    "videos": 66,
     "median_views": 8.0,
     "best": {
-      "title": "There Was Someone In The School Bell Tower",
-      "views": 260
+      "title": "There Was Someone Under My Mattress",
+      "views": 280
     },
     "winners": [
+      "There Was Someone Under My Mattress",
       "There Was Someone In The School Bell Tower",
-      "I Found A Wooden Mantle Clock In My Estate Sale",
-      "There Was Someone Inside My Walls",
-      "I Found A Brass Intercom In My Attic",
-      "There Was Someone At Mile Marker 47"
+      "Do Not Answer If The Toy Phone Calls Your Name",
+      "Do Not Answer If The Wicker Birdcage Calls",
+      "There Was Someone On Floor Twelve"
     ],
     "losers": [
       "The Harvest Effigy That Whispered My Name",
       "There Was Someone Sewing My Shadow",
       "The Vanity Mirror That Showed A Different House",
       "The Service Elevator That Served The Ghost Floor",
-      "The Silver Watch That Ticked Backward"
+      "I Found A Handwritten Ledger In My Lighthouse"
     ],
     "by_length": {
       "short": {
-        "videos": 37,
-        "median_views": 8
+        "videos": 49,
+        "median_views": 10
       },
       "long": {
         "videos": 17,
@@ -161,9 +161,9 @@
     }
   },
   "ch6_universal_stories": {
-    "updated": "2026-11-23",
-    "videos": 53,
-    "median_views": 4,
+    "updated": "2026-11-30",
+    "videos": 65,
+    "median_views": 3,
     "best": {
       "title": "He Saved This Pup... Years Later It Saved Him",
       "views": 602
@@ -183,9 +183,13 @@
       "This Retired Search Dog Waited 7 Years For His Handler"
     ],
     "by_length": {
+      "short": {
+        "videos": 1,
+        "median_views": 0
+      },
       "long": {
-        "videos": 53,
-        "median_views": 4
+        "videos": 64,
+        "median_views": 3.0
       }
     }
   }
