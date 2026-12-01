@@ -11,13 +11,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from src.state import is_done, today_utc  # noqa: E402
+from src.state import is_done, target_day  # noqa: E402
 
 
 def main() -> None:
     slot = int(sys.argv[1])
     channels = json.loads((ROOT / "config" / "channels.json").read_text(encoding="utf-8"))["channels"]
-    pending = [cid for cid, cfg in channels.items() if cfg.get("enabled") and not is_done(cid, slot, today_utc())]
+    pending = [cid for cid, cfg in channels.items() if cfg.get("enabled") and slot < len(cfg["publish_times_utc"]) and not is_done(cid, slot, target_day(cid, slot))]
     print(f"slot {slot} bekleyen kanallar: {pending or '-'}")
     output = os.environ.get("GITHUB_OUTPUT")
     if output:

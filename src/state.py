@@ -10,7 +10,7 @@ import os
 import subprocess
 import tempfile
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -24,6 +24,23 @@ log = logging.getLogger(__name__)
 
 def today_utc(now: datetime | None = None) -> str:
     return (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
+
+
+# Slotun en erken başlayabileceği UTC saati (cron'lar: slot 0 05:00/08:00, slot 1 12:30/15:30).
+# Bu saatten önce başlayan bir çalışma, GitHub zamanlayıcısının geciktirdiği bir önceki günün çalışmasıdır.
+SLOT_EARLIEST_HOUR = {0: 5, 1: 12}
+
+
+def target_day(channel_id: str, slot: int | None, now: datetime | None = None) -> str:
+    """Bu çalışmanın hangi günün slotunu üreteceği.
+
+    Slotun en erken saatinden önce başlayan bir çalışma, gece yarısını geçmiş gecikmeli bir çalışmadır ve her zaman
+    önceki günün slotuna aittir: o slot eksikse tamamlar, üretilmişse atlanır. Böylece hiçbir günün videosu
+    kaybolmaz ve bugünün slotu sabaha karşı, kötü bir saatte üretilmez."""
+    now = now or datetime.now(timezone.utc)
+    if slot is None or now.hour >= SLOT_EARLIEST_HOUR.get(slot, 0):
+        return today_utc(now)
+    return today_utc(now - timedelta(days=1))
 
 
 def load_log() -> dict[str, dict[str, list[str]]]:

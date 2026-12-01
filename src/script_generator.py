@@ -36,6 +36,7 @@ MODEL_CHAIN = list(dict.fromkeys(
     ) if m]
 ))
 OVERLOAD_LIMIT = 2              # bir model bu kadar kez pes ettirirse (503/504) çalışmanın geri kalanında atlanır
+OVERLOAD_COOLDOWN = 90          # tüm modeller "yoğun" işaretlenince beklenecek süre (sn); sonra sayaçlar sıfırlanır
 MAX_REQUESTS = 16               # bir senaryo için toplam istek tavanı
 TRANSIENT_TRIES = 2             # aynı modelde 503/bağlantı kopması için deneme
 CONTENT_TRIES = 2               # aynı modelde geçersiz içerik (kelime sayısı, şema) için deneme
@@ -271,6 +272,22 @@ def _check_minors(channel: dict[str, Any], narration: str, image_prompt: str) ->
             raise ValueError(f"Çocuk/reşit olmayan karakter ifadesi ({label}): '{found.group(0)}'")
 
 
+def _title_ban_block(channel: dict[str, Any]) -> str:
+    """Son başlıkların açılış ve bitiş kalıplarını açıkça yasaklar (kod bu kalıpları zaten reddediyor; Gemini'ye
+    baştan söylemek reddedilen istekleri ve kota israfını azaltır)."""
+    recent = get_titles(channel["id"])
+    openings = list(dict.fromkeys(" ".join(_title_words(t)[:3]) for t in reversed(recent[-3:]) if len(_title_words(t)) >= 3))
+    endings = list(dict.fromkeys(" ".join(_title_words(t)[-4:]) for t in reversed(recent[-8:]) if len(_title_words(t)) >= 4))
+    lines = []
+    if openings:
+        lines.append("- The title must NOT start with these words: " + "; ".join(f'"{o}"' for o in openings) + ".")
+    if endings:
+        lines.append("- The title must NOT end with these words: " + "; ".join(f'"{e}"' for e in endings) + ".")
+    if not lines:
+        return ""
+    return "FORBIDDEN TITLE PATTERNS (used too recently on this channel):\n" + "\n".join(lines) + "\n"
+
+
 def _bible_block(channel: dict[str, Any]) -> str:
     """Hikaye kahramanlı kanallarda (mitoloji, korku, hayvan hikayeleri) sabit karakter; diğerlerinde her sahne farklı görsel."""
     if not channel.get("story_bible"):
@@ -313,7 +330,7 @@ SUBJECT VARIETY: the central subject of the new video (the person, object, place
 
 RECENT TITLES ON THIS CHANNEL (the new title must NOT reuse their wording, sentence structure or ending; a viewer scrolling the channel must see clearly different titles):
 {titles_block}
-{_popular_block(channel)}
+{_title_ban_block(channel)}{_popular_block(channel)}
 {_direction_block(direction, channel)}
 THE HOOK (scene 1, the 3 seconds that decide everything):
 - Scene 1 narration is {profile['edge']} words. It must open a curiosity loop the viewer can only close by watching to the end: state a shocking, impossible or contradictory fact, or a direct challenge, but WITHHOLD the explanation until the last third of the video.
@@ -698,6 +715,15 @@ def _classify_error(exc: Exception) -> tuple[str, float]:
     return "content", 0.0
 
 
+def reset_overload() -> None:
+    """Yoğunluk (503/504) sayaçlarını sıfırlar; günlük kotası dolan modeller (429) atlanmaya devam eder."""
+    _overload_hits.clear()
+
+
+def _all_unavailable() -> bool:
+    return all(m in _exhausted_models or _overload_hits.get(m, 0) >= OVERLOAD_LIMIT for m in MODEL_CHAIN)
+
+
 def generate_script(channel: dict[str, Any], past_topics: list[str]) -> dict[str, Any]:
     """Kanal için yeni bir senaryo üretir.
 
@@ -716,6 +742,13 @@ def generate_script(channel: dict[str, Any], past_topics: list[str]) -> dict[str
 
     last_error: Exception | None = None
     requests_made = 0
+    # Kısa bir Gemini kesintisi bütün modelleri "yoğun" işaretlediyse sonraki kanallar hiç denemeden düşmesin:
+    # bir kez soğuma süresi beklenir ve yoğunluk sayaçları sıfırlanır (kota dolan modeller hariç).
+    if _all_unavailable() and any(m not in _exhausted_models for m in MODEL_CHAIN):
+        log.warning("[%s] Tüm Gemini modelleri yoğun işaretli; %d sn bekleyip yeniden denenecek",
+                    channel["id"], OVERLOAD_COOLDOWN)
+        time.sleep(OVERLOAD_COOLDOWN)
+        reset_overload()
     for model in MODEL_CHAIN:
         if model in _exhausted_models:
             continue
@@ -765,4 +798,6 @@ def generate_script(channel: dict[str, Any], past_topics: list[str]) -> dict[str
                         break
         if requests_made >= MAX_REQUESTS:
             break
+    if last_error is None:
+        raise RuntimeError("Senaryo üretilemedi: tüm Gemini modelleri bu çalışmada yoğun veya günlük kotası dolu")
     raise RuntimeError(f"Senaryo üretilemedi ({requests_made} istek): {last_error}") from last_error

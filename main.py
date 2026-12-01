@@ -22,8 +22,8 @@ from src.config_loader import (
 )
 from src.image_generator import generate_images
 from src.notifier import notify_failures, notify_uploaded, register_publish
-from src.script_generator import generate_script
-from src.state import is_done, mark_done, sync_state, today_utc
+from src.script_generator import generate_script, reset_overload
+from src.state import is_done, mark_done, sync_state, target_day, today_utc
 from src.styles import resolve_style
 from src.video_editor import render_video
 from src.youtube_uploader import compute_publish_at, slot_target, upload_video
@@ -180,16 +180,32 @@ def main() -> int:
         log.error("Çalıştırılacak aktif kanal yok (channels.json'da enabled=true yapın).")
         return 1
 
-    day = today_utc()
+    if args.schedule_slot is not None:
+        # Günde tek video yayınlayan kanalın (publish_times_utc tek saat) ikinci slotu yoktur: hata değil, atlanır
+        skipped = [c["id"] for c in channels
+                   if c["schedule_mode"] == "scheduled" and args.schedule_slot >= len(c["publish_times_utc"])]
+        if skipped:
+            log.info("Slot %d bu kanallarda yok (günde tek video): %s", args.schedule_slot, skipped)
+        channels = [c for c in channels if c["id"] not in skipped]
     channels = order_channels(channels, args.schedule_slot)
+    # Her kanalın hangi günün slotunu üreteceği çalışmanın başında bir kez belirlenir: gece yarısını geçerek başlayan
+    # gecikmeli bir çalışma önceki günün eksik slotunu tamamlar (bkz. state.target_day).
+    days = {
+        channel["id"]: target_day(channel["id"], args.schedule_slot) if args.schedule_slot is not None else today_utc()
+        for channel in channels
+    }
     pending: list[dict[str, Any]] = []
     for channel in channels:
+        day = days[channel["id"]]
         if (
             args.schedule_slot is not None and not args.dry_run and not args.force
             and channel["schedule_mode"] == "scheduled" and is_done(channel["id"], args.schedule_slot, day)
         ):
             log.info("[%s] Slot %d bugün (%s) zaten üretilmiş; atlanıyor", channel["id"], args.schedule_slot, day)
             continue
+        if day != today_utc():
+            log.warning("[%s] Gecikmeli çalışma: önceki günün (%s) eksik slot %d videosu üretilecek",
+                        channel["id"], day, args.schedule_slot)
         pending.append(channel)
 
     def over_budget() -> bool:
@@ -204,6 +220,7 @@ def main() -> int:
             if pass_no > 1:
                 log.info("=== %d. tur: %d kanal yeniden denenecek (%d sn sonra) ===", pass_no, len(pending), PASS_WAIT_SECONDS)
                 time.sleep(PASS_WAIT_SECONDS)
+                reset_overload()   # ilk turda "yoğun" işaretlenen modeller ikinci turda yeniden denensin
             still_failing: list[dict[str, Any]] = []
             for channel in pending:
                 if over_budget():
@@ -212,7 +229,7 @@ def main() -> int:
                     continue
                 log.info("=== Kanal: %s ===", channel["id"])
                 try:
-                    run_channel(channel, args, day)
+                    run_channel(channel, args, days[channel["id"]])
                     succeeded.append(channel["id"])
                     failed.pop(channel["id"], None)
                 except Exception as exc:  # bir kanalın hatası diğer kanalları durdurmasın

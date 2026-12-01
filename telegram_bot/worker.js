@@ -1,6 +1,7 @@
 // Telegram botu (Cloudflare Workers, ücretsiz katman): kanal menüsü, istatistikler ve "yayında" bildirimleri.
 // Gerekli gizli değerler: TELEGRAM_BOT_TOKEN, CHAT_ID, WEBHOOK_SECRET, REGISTER_SECRET,
 //                          YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (youtube.readonly yetkili token)
+//                          GITHUB_TOKEN (isteğe bağlı: üretimi tam saatinde başlatmak için, bkz. dispatchProduction)
 // Değişken: CHANNELS (JSON: [{id, name, emoji, yt}]). KV bağlaması: KV.
 
 const TR_OFFSET_MS = 3 * 3600 * 1000;          // TSİ = UTC+3
@@ -23,6 +24,7 @@ export default {
   async scheduled(event, env, ctx) {
     if (event.cron === "0 21 * * *") ctx.waitUntil(dailyRollover(env).catch((e) => console.error("rollover", e)));
     ctx.waitUntil(flushPending(env).catch((e) => console.error("flush", e)));
+    ctx.waitUntil(dispatchProduction(env, event.scheduledTime).catch((e) => console.error("dispatch", e)));
   },
 };
 
@@ -282,6 +284,51 @@ async function onImage(request, env) {
     return new Response(bytes, { headers: { "content-type": "image/jpeg" } });
   }
   return new Response(out, { headers: { "content-type": "image/png" } });
+}
+
+// ---------------------------------------------------------------- üretimi tam saatinde başlatma
+// GitHub'ın kendi zamanlayıcısı 8-14 saat geç kalabiliyor; workflow_dispatch ise hemen başlar. Bu Worker zaten
+// 5 dakikada bir çalıştığından, belirlenen saatte GitHub'a "şimdi çalış" komutu gönderir. GitHub cron'ları yedek
+// olarak kalır: geç geldiklerinde slot zaten üretilmiş olduğu için hiçbir şey yapmazlar.
+// Gerekli gizli değer: GITHUB_TOKEN (yalnızca bu depoda Actions: Read and write yetkili ince ayarlı erişim anahtarı).
+const GITHUB_REPO = "Wuubz/youtube-shorts-otomasyon";
+const GITHUB_WORKFLOW = "daily_shorts.yml";
+// UTC saat:dakika -> slot. Slot 0 yayınları 12:00-16:00, slot 1 yayınları 20:00-01:00 UTC; bir çalışma ~30-60 dk.
+const DISPATCH_TIMES = [
+  { hour: 10, minute: 0, slot: "0" },
+  { hour: 17, minute: 30, slot: "1" },
+];
+
+async function dispatchProduction(env, scheduledTime) {
+  if (!env.GITHUB_TOKEN) return;                       // anahtar eklenmediyse eski davranış (yalnızca GitHub cron)
+  const now = new Date(scheduledTime || Date.now());
+  const minutes = now.getUTCHours() * 60 + now.getUTCMinutes();
+  for (const t of DISPATCH_TIMES) {
+    const at = t.hour * 60 + t.minute;
+    if (minutes < at || minutes >= at + 15) continue;  // 15 dk pencere: bir tetik kaçarsa sonraki yakalar
+    const key = `dispatch:${now.toISOString().slice(0, 10)}:${t.slot}`;
+    if (await env.KV.get(key)) continue;               // bugün bu slot zaten gönderildi
+    const res = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/actions/workflows/${GITHUB_WORKFLOW}/dispatches`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "shorts-bot-worker",
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({ ref: "main", inputs: { channel: "all_enabled", schedule_slot: t.slot, dry_run: false } }),
+    });
+    if (res.status === 204) {
+      await env.KV.put(key, "1", { expirationTtl: 3 * 86400 });
+    } else {
+      const detail = (await res.text()).slice(0, 200);
+      await env.KV.put(key, "hata", { expirationTtl: 3 * 86400 }); // aynı hata her 5 dakikada bir tekrar bildirilmesin
+      await send(env, `⚠️ <b>Üretim başlatılamadı</b> (slot ${t.slot})
+GitHub yanıtı: HTTP ${res.status} ${esc(detail)}
+GitHub'ın kendi zamanlayıcısı yedek olarak çalışacak.`);
+    }
+  }
 }
 
 // ---------------------------------------------------------------- "yayında" bildirimleri

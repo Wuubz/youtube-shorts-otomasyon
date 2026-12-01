@@ -492,11 +492,8 @@
       "rate": "+0%",
       "pitch": "+0Hz",
       "category_id": "15",
-      "daily_target": 2,
-      "publish_times_utc": [
-        "12:00",
-        "19:00"
-      ],
+      "daily_target": 1,
+      "publish_times_utc": ["12:00"],
       "schedule_mode": "scheduled",
       "env_prefix": "YT_CH6",
       "display_name": "Pure Paws Stories",

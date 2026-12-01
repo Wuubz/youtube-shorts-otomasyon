@@ -2,8 +2,9 @@ name: Daily YouTube Shorts Automation
 
 on:
   schedule:
-    # GitHub zamanlayıcısı 2-5 saat geç tetikleyebiliyor; bu yüzden çalışmalar yayın saatlerinden ~7 saat önce
-    # başlatılır. Yedek cron'lar yalnızca atlanan/çöken kanalları üretir (bugün zaten üretilen slot atlanır).
+    # Asıl tetikleyici Telegram botunun Cloudflare Worker'ıdır (10:00 ve 17:30 UTC'de workflow_dispatch, bkz.
+    # telegram_bot/worker.js). GitHub zamanlayıcısı 8-14 saat geç kalabildiği için bu cron'lar yalnızca yedektir:
+    # geç geldiklerinde slot zaten üretilmişse atlanır; gece yarısından sonra gelen çalışma önceki güne yazılır.
     - cron: "0 5 * * *"     # slot 0 (yayınlar 12:00-16:00 UTC)
     - cron: "0 8 * * *"     # slot 0 yedek
     - cron: "30 12 * * *"   # slot 1 (yayınlar 19:00-01:00 UTC)
