@@ -627,10 +627,10 @@
       "Osiris: The hidden myth of how Osiris forged the secret underworld gateway that trapped his own soul.",
       "Apollo: The hidden myth of how the sun god sacrificed his golden chariot to stop a deadly Norse ice plague.",
       "Athena: The terrifying secret behind how she created Medusa to forge the ultimate underworld weapon.",
-      "Amaterasu: The Shinto sun goddess trapped herself in a heavenly cave, plunging the world into terrifying darkness."
+      "Amaterasu: The Shinto sun goddess trapped herself in a heavenly cave, plunging the world into terrifying darkness.",
+      "Thor: The terrifying Norse myth of the iron forest where the thunder god faced a hidden curse of blood."
     ],
     "themes": [
-      "Dragons, sea monsters and mythical beasts",
       "Underworld myths: Hades, Hel, the Duat and Yomi",
       "Egyptian myths of Osiris, Isis, Ra and Apophis",
       "Norse creatures such as Fenrir, Jormungandr and the valkyries",
@@ -689,10 +689,10 @@
       "Egyptian myths of Osiris, Isis, Ra and Apophis",
       "Norse creatures such as Fenrir, Jormungandr and the valkyries",
       "Greek heroes and monsters such as Heracles, Perseus and Medusa",
-      "Japanese kami and Shinto creation myths"
+      "Japanese kami and Shinto creation myths",
+      "Celtic and Slavic folklore creatures"
     ],
     "titles": [
-      "When Isis Met Ra #Shorts",
       "Fenrir And The Chain That Changed Everything #Shorts",
       "What Really Happened To Athena's Shield #Shorts",
       "When Izanagi Met Izanami In The Land Of The Dead #Shorts",
@@ -731,9 +731,10 @@
       "When Osiris Met The Underworld Gatekeeper #Shorts",
       "Apollo And The Frozen Chariot That Changed Everything #Shorts",
       "The Secret Athena Took To The Grave #Shorts",
-      "Amaterasu And The Cave That Trapped The Sun #Shorts"
+      "Amaterasu And The Cave That Trapped The Sun #Shorts",
+      "Thor Never Forgave The Iron Forest #Shorts"
     ],
-    "count": 73
+    "count": 74
   },
   "ch5_midnight_horror": {
     "topics": [
