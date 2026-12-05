@@ -840,10 +840,10 @@
       "A homeowner home alone discovers someone inside their apartment walls, leading to a terrifying final choice.",
       "Creepy vintage adult doll: an antique bisque doll in an old attic blinks its glass eyes.",
       "The antique medical journal that records surgeries performed by unseen hospital staff during the night.",
-      "Hotel deadbolt mystery: A night manager hears a vacant room lock from inside and discovers something in the vents."
+      "Hotel deadbolt mystery: A night manager hears a vacant room lock from inside and discovers something in the vents.",
+      "Cast-Iron Radiator: A tenant hears rhythmic metallic knocking inside his dry bedroom pipes that begins answering his own taps."
     ],
     "themes": [
-      "Rural folklore horror with scarecrow-style legends",
       "Fictional unexplained disappearances with an eerie twist",
       "Night-shift and lone-worker creepy encounters",
       "A haunted house and something living inside the walls",
@@ -902,10 +902,10 @@
       "Home-alone and babysitter horror with a final twist",
       "Creepy dolls, toys and children's drawings",
       "Abandoned hospitals, schools and other forgotten places",
-      "Hotel, elevator and apartment building horror"
+      "Hotel, elevator and apartment building horror",
+      "Sounds in the dark: knocking, whispers and footsteps"
     ],
     "titles": [
-      "The Bedroom Wall That Breathed Every Night #Shorts",
       "The Sleep Paralysis Shadow That Followed Me To Work #Shorts",
       "I Found A Metal Call Bell In My Pantry #Shorts",
       "The Wooden Marionette That Moved Without Strings #Shorts",
@@ -944,9 +944,10 @@
       "I Found A Hidden Room In My Apartment Walls #Shorts",
       "The Porcelain Doll That Blinked Its Glass Eyes #Shorts",
       "The Surgical Ledger That Logged Future Operations #Shorts",
-      "The Deadbolt That Locked From Inside #Shorts"
+      "The Deadbolt That Locked From Inside #Shorts",
+      "The Radiator That Knocked Back #Shorts"
     ],
-    "count": 79
+    "count": 80
   },
   "ch6_universal_stories": {
     "topics": [
