@@ -855,10 +855,10 @@
       "Hotel deadbolt mystery: A night manager hears a vacant room lock from inside and discovers something in the vents.",
       "Cast-Iron Radiator: A tenant hears rhythmic metallic knocking inside his dry bedroom pipes that begins answering his own taps.",
       "A metal box in a campfire pit: an adult hiker digs up a sealed iron chest containing audio tapes of tonight.",
-      "Mirror doppelganger: an adult man discovers his bathroom reflection operates independently and whispers his name."
+      "Mirror doppelganger: an adult man discovers his bathroom reflection operates independently and whispers his name.",
+      "The Rotary Switchboard: An antique telephone operator board that receives midnight calls from rooms that no longer exist."
     ],
     "themes": [
-      "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
       "Home-alone and babysitter horror with a final twist",
       "Creepy dolls, toys and children's drawings",
@@ -917,10 +917,10 @@
       "Hotel, elevator and apartment building horror",
       "Sounds in the dark: knocking, whispers and footsteps",
       "Forest, camping and wilderness horror",
-      "Doppelgangers and mirror horror"
+      "Doppelgangers and mirror horror",
+      "Urban legends and unsettling phone calls"
     ],
     "titles": [
-      "The Wooden Marionette That Moved Without Strings #Shorts",
       "There Was Someone In Drawer Four #Shorts",
       "The Service Elevator That Served The Ghost Floor #Shorts",
       "I Found A Heavy Iron Key In My Kitchen #Shorts",
@@ -959,9 +959,10 @@
       "The Deadbolt That Locked From Inside #Shorts",
       "The Radiator That Knocked Back #Shorts",
       "I Found A Sealed Box In My Campfire #Shorts",
-      "Do Not Answer If The Glass Calls Your Name #Shorts"
+      "Do Not Answer If The Glass Calls Your Name #Shorts",
+      "The Antique Switchboard That Called From Room Zero #Shorts"
     ],
-    "count": 82
+    "count": 83
   },
   "ch6_universal_stories": {
     "topics": [
