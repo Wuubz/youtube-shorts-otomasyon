@@ -1,14 +1,4 @@
 {
-  "2026-11-30": {
-    "0": [
-      "ch6_universal_stories",
-      "ch3_dark_psychology",
-      "ch1_cosmic_whatif",
-      "ch2_dark_history",
-      "ch4_epic_mythology",
-      "ch5_midnight_horror"
-    ]
-  },
   "2026-12-01": {
     "0": [
       "ch1_cosmic_whatif",
@@ -110,6 +100,11 @@
       "ch2_dark_history",
       "ch4_epic_mythology",
       "ch5_midnight_horror"
+    ]
+  },
+  "2026-12-07": {
+    "0": [
+      "ch6_universal_stories"
     ]
   }
 }
