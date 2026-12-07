@@ -1,8 +1,8 @@
 {
   "ch1_cosmic_whatif": {
-    "updated": "2026-11-30",
-    "videos": 68,
-    "median_views": 27.0,
+    "updated": "2026-12-07",
+    "videos": 81,
+    "median_views": 25,
     "best": {
       "title": "The Light Speed Journey That Stopps Time",
       "views": 881
@@ -23,8 +23,8 @@
     ],
     "by_length": {
       "short": {
-        "videos": 49,
-        "median_views": 25
+        "videos": 62,
+        "median_views": 23.5
       },
       "long": {
         "videos": 19,
@@ -33,9 +33,9 @@
     }
   },
   "ch2_dark_history": {
-    "updated": "2026-11-30",
-    "videos": 68,
-    "median_views": 19.0,
+    "updated": "2026-12-07",
+    "videos": 81,
+    "median_views": 16,
     "best": {
       "title": "The King That Vanished in 2004 BC",
       "views": 299
@@ -56,19 +56,19 @@
     ],
     "by_length": {
       "short": {
-        "videos": 37,
-        "median_views": 16
+        "videos": 45,
+        "median_views": 14
       },
       "long": {
-        "videos": 31,
-        "median_views": 19
+        "videos": 36,
+        "median_views": 19.0
       }
     }
   },
   "ch3_dark_psychology": {
-    "updated": "2026-11-30",
-    "videos": 65,
-    "median_views": 80,
+    "updated": "2026-12-07",
+    "videos": 78,
+    "median_views": 73.5,
     "best": {
       "title": "Why Fleeing Awkward Tension Destroys Your Respect",
       "views": 1065
@@ -77,27 +77,27 @@
       "Why Fleeing Awkward Tension Destroys Your Respect",
       "The Stoic Secret to Stopping Overthinking",
       "Why Agreeing With Everyone Destroys Respect",
-      "The Stoic Secret to Never Feeling Betrayed",
-      "Why Explaining Your Decisions Destroys Authority"
+      "3 Signs Someone Is Terrified of Negotiation",
+      "Why Crossing Your Arms Destroys Your First Impression"
     ],
     "losers": [
+      "Why Checking Your Phone When Alone Destroys Respect",
       "Why Constant Nodding Makes People Lose Respect For You",
       "Why Mirroring Your Partner Destroys Real Attraction",
-      "Why Answering Personal Questions Destroys Respect",
-      "Why Random Numbers Make You Overpay",
-      "Why Mirroring Someone Makes You Lose Authority"
+      "Why Buying Gifts For Your Date Destroys Your Respect",
+      "Why Answering Personal Questions Destroys Respect"
     ],
     "by_length": {
       "long": {
-        "videos": 65,
-        "median_views": 80
+        "videos": 78,
+        "median_views": 73.5
       }
     }
   },
   "ch4_epic_mythology": {
-    "updated": "2026-11-30",
-    "videos": 66,
-    "median_views": 28.0,
+    "updated": "2026-12-07",
+    "videos": 79,
+    "median_views": 28,
     "best": {
       "title": "The God Who Orchestrated His Own Death",
       "views": 1283
@@ -111,26 +111,26 @@
     ],
     "losers": [
       "How Freya Lost Her Sacred Collar",
-      "When Hermes Met Tiamat In The Void",
-      "Poseidon Never Forgave Zeus",
-      "When Hera Met The Titan Traitors",
-      "The Darkest Prophecy Ever Told About Prince Yamato Takeru"
+      "The Secret Athena Took To The Grave",
+      "Apollo And The Frozen Chariot That Changed Everything",
+      "How Aphrodite Lost Her Immortal Power",
+      "When Hermes Met Tiamat In The Void"
     ],
     "by_length": {
       "short": {
-        "videos": 13,
-        "median_views": 18
+        "videos": 15,
+        "median_views": 21
       },
       "long": {
-        "videos": 53,
-        "median_views": 30
+        "videos": 64,
+        "median_views": 30.0
       }
     }
   },
   "ch5_midnight_horror": {
-    "updated": "2026-11-30",
-    "videos": 66,
-    "median_views": 8.0,
+    "updated": "2026-12-07",
+    "videos": 79,
+    "median_views": 10,
     "best": {
       "title": "There Was Someone Under My Mattress",
       "views": 280
@@ -151,19 +151,19 @@
     ],
     "by_length": {
       "short": {
-        "videos": 49,
-        "median_views": 10
+        "videos": 61,
+        "median_views": 11
       },
       "long": {
-        "videos": 17,
-        "median_views": 8
+        "videos": 18,
+        "median_views": 8.0
       }
     }
   },
   "ch6_universal_stories": {
-    "updated": "2026-11-30",
-    "videos": 65,
-    "median_views": 3,
+    "updated": "2026-12-07",
+    "videos": 76,
+    "median_views": 2.0,
     "best": {
       "title": "He Saved This Pup... Years Later It Saved Him",
       "views": 602
@@ -188,8 +188,8 @@
         "median_views": 0
       },
       "long": {
-        "videos": 64,
-        "median_views": 3.0
+        "videos": 75,
+        "median_views": 2
       }
     }
   }
