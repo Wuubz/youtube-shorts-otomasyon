@@ -90,10 +90,10 @@
       "GPS Satellites: relativity causes orbital atomic clocks to age faster than Earth time, requiring constant correction.",
       "CMB Axis of Evil: Cosmic microwave background temperature fluctuations unexpectedly align with Earth's orbital plane.",
       "Runaway supermassive black hole: A rogue black hole ejected from its galaxy is creating a 200,000-light-year trail of new stars.",
-      "Large Magellanic Cloud: its impending collision with the Milky Way will ignite Sagittarius A* into a quasar."
+      "Large Magellanic Cloud: its impending collision with the Milky Way will ignite Sagittarius A* into a quasar.",
+      "Magnetar SGR 1935+2154: A magnetic dead star unexpectedly sped up its rotation during a rare cosmic anti-glitch."
     ],
     "themes": [
-      "Exoplanets and the search for alien life",
       "Voyager probes, lonely spacecraft and humanity's farthest explorers",
       "Time dilation, relativity and light-speed thought experiments",
       "The Big Bang, the early universe and the cosmic microwave background",
@@ -152,10 +152,10 @@
       "Time dilation, relativity and light-speed thought experiments",
       "The Big Bang, the early universe and the cosmic microwave background",
       "Black holes and their strange physics",
-      "Galaxy collisions, the Milky Way and the Local Group"
+      "Galaxy collisions, the Milky Way and the Local Group",
+      "Neutron stars, pulsars and magnetars"
     ],
     "titles": [
-      "The Light Speed Journey That Stopps Time #Shorts",
       "The Cosmic Cold Spot Is Secretly A Universe Collision #Shorts",
       "What Happens If You Fall Into A Singularity? #Shorts",
       "This Cosmic Gas Cloud Should Not Exist #Shorts",
@@ -194,9 +194,10 @@
       "GPS Satellites Are Secretly Living In The Future #Shorts",
       "The Big Bang Echo Is Secretly Pointing At Us #Shorts",
       "A Rogue Black Hole Is Secretly Building Stars #Shorts",
-      "What Happens If The Magellanic Cloud Hits Us? #Shorts"
+      "What Happens If The Magellanic Cloud Hits Us? #Shorts",
+      "Magnetar 1935 Is Secretly Speeding Up #Shorts"
     ],
-    "count": 90
+    "count": 91
   },
   "ch2_dark_history": {
     "topics": [
