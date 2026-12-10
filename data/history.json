@@ -883,10 +883,10 @@
       "Glitched car dashcam: A driver discovers a time loop recording inside his parked car garage.",
       "Smartphone Cloud Backup: An adult technician discovers cloud photos taken from inside his screen looking out.",
       "Highway Rumble Strip: A driver realizes the metallic vibration from roadside rumble strips is pronouncing their name.",
-      "Scarecrow Bell: An old farmer buries a chiming bell from a field effigy, only to hear it toll inside his own mattress."
+      "Scarecrow Bell: An old farmer buries a chiming bell from a field effigy, only to hear it toll inside his own mattress.",
+      "Photo enlarger: A darkroom enlarger projects pictures of missing strangers before disappearing its owner."
     ],
     "themes": [
-      "Sounds in the dark: knocking, whispers and footsteps",
       "Forest, camping and wilderness horror",
       "Doppelgangers and mirror horror",
       "Urban legends and unsettling phone calls",
@@ -945,10 +945,10 @@
       "Time loops and glitches in reality",
       "Smartphone, internet and AI-gone-wrong horror",
       "Road trip, hitchhiker and empty highway legends",
-      "Rural folklore horror with scarecrow-style legends"
+      "Rural folklore horror with scarecrow-style legends",
+      "Fictional unexplained disappearances with an eerie twist"
     ],
     "titles": [
-      "There Was Someone On The Demolished Line #Shorts",
       "I Found A Heavy Pocket Watch In My Attic #Shorts",
       "The Stopwatch That Ticks Backwards #Shorts",
       "The Smartphone AI That Saw Someone Else #Shorts",
@@ -987,9 +987,10 @@
       "I Found A Glitched Dashcam In My Garage #Shorts",
       "The Phone Camera That Filmed From Inside My Screen #Shorts",
       "The Highway Rumble Strip That Spoke My Name #Shorts",
-      "The Scarecrow Bell That Rang Under Soil #Shorts"
+      "The Scarecrow Bell That Rang Under Soil #Shorts",
+      "The Photo Enlarger That Filmed Missing Strangers #Shorts"
     ],
-    "count": 88
+    "count": 89
   },
   "ch6_universal_stories": {
     "topics": [
