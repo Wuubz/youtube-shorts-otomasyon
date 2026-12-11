@@ -699,10 +699,10 @@
       "Anubis: The jackal god swallowed Apophis's venom to protect Ra's solar barge and save creation.",
       "Valkyries: The tragic myth of Brynhildr defying Odin and her terrible curse of vengeance.",
       "Athena: How the wisdom goddess gifted Medusa's miraculous blood to resurrect mortals, triggering Zeus's wrath.",
-      "Susanoo: The Shinto storm god tricked the eight-headed serpent Yamata no Orochi to claim the sacred Kusanagi blade."
+      "Susanoo: The Shinto storm god tricked the eight-headed serpent Yamata no Orochi to claim the sacred Kusanagi blade.",
+      "Hel: The Norse underworld queen broke her sacred boundary in Slavic lands and paid a heavy price to Leshy."
     ],
     "themes": [
-      "Dragons, sea monsters and mythical beasts",
       "Underworld myths: Hades, Hel, the Duat and Yomi",
       "Egyptian myths of Osiris, Isis, Ra and Apophis",
       "Norse creatures such as Fenrir, Jormungandr and the valkyries",
@@ -761,10 +761,10 @@
       "Egyptian myths of Osiris, Isis, Ra and Apophis",
       "Norse creatures such as Fenrir, Jormungandr and the valkyries",
       "Greek heroes and monsters such as Heracles, Perseus and Medusa",
-      "Japanese kami and Shinto creation myths"
+      "Japanese kami and Shinto creation myths",
+      "Celtic and Slavic folklore creatures"
     ],
     "titles": [
-      "When Horus Met Seth #Shorts",
       "How Hel Stole The Light of Asgard #Shorts",
       "Aphrodite's Forbidden Love #Shorts",
       "The Night Amaterasu Hid The Sun #Shorts",
@@ -803,9 +803,10 @@
       "Anubis's Forbidden Oath #Shorts",
       "Valkyries Never Forgave Odin #Shorts",
       "What Really Happened To Athena's Darkest Gift #Shorts",
-      "Susanoo And The Sacred Blade That Changed Everything #Shorts"
+      "Susanoo And The Sacred Blade That Changed Everything #Shorts",
+      "Hel Broke Her Underworld Oath And Paid For It #Shorts"
     ],
-    "count": 91
+    "count": 92
   },
   "ch5_midnight_horror": {
     "topics": [
