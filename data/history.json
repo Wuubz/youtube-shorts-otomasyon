@@ -901,10 +901,10 @@
       "Photo enlarger: A darkroom enlarger projects pictures of missing strangers before disappearing its owner.",
       "Lone weather guard: discovers a breathing suit sealed inside his locked station airlock.",
       "Victorian Wall Chute: An adult homeowner hears items falling from an empty attic inside his bedroom laundry shaft.",
-      "Weighted blanket horror: a man discovers a living entity sewn inside his heavy quilt."
+      "Weighted blanket horror: a man discovers a living entity sewn inside his heavy quilt.",
+      "Pet tracker horror: a house-sitter discovers a smart collar app tracking a second live signal inside the dark house."
     ],
     "themes": [
-      "Cursed objects and haunted antiques",
       "Time loops and glitches in reality",
       "Smartphone, internet and AI-gone-wrong horror",
       "Road trip, hitchhiker and empty highway legends",
@@ -963,10 +963,10 @@
       "Fictional unexplained disappearances with an eerie twist",
       "Night-shift and lone-worker creepy encounters",
       "A haunted house and something living inside the walls",
-      "Sleep paralysis and nightmare creatures"
+      "Sleep paralysis and nightmare creatures",
+      "Home-alone and babysitter horror with a final twist"
     ],
     "titles": [
-      "There Was Someone At Mile Marker 47 #Shorts",
       "Do Not Answer If The Wicker Birdcage Calls #Shorts",
       "The Toll Booth That Counted Vanished Cars #Shorts",
       "I Found A Handwritten Ledger In My Lighthouse #Shorts",
@@ -1005,9 +1005,10 @@
       "The Photo Enlarger That Filmed Missing Strangers #Shorts",
       "I Found A Damp Coat In My Airlock #Shorts",
       "The Wall Chute That Dropped Warm Clothes #Shorts",
-      "My Weighted Blanket Started Breathing #Shorts"
+      "My Weighted Blanket Started Breathing #Shorts",
+      "There Was Someone Inside My Pet Tracker #Shorts"
     ],
-    "count": 92
+    "count": 93
   },
   "ch6_universal_stories": {
     "topics": [
