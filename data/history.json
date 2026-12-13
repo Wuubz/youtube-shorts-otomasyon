@@ -911,10 +911,10 @@
       "Victorian Wall Chute: An adult homeowner hears items falling from an empty attic inside his bedroom laundry shaft.",
       "Weighted blanket horror: a man discovers a living entity sewn inside his heavy quilt.",
       "Pet tracker horror: a house-sitter discovers a smart collar app tracking a second live signal inside the dark house.",
-      "Vintage Dollhouse Horror: An adult restorer finds red crayon drawings inside an antique dollhouse predicting a presence."
+      "Vintage Dollhouse Horror: An adult restorer finds red crayon drawings inside an antique dollhouse predicting a presence.",
+      "Abandoned asylum: A night-shift archivist discovers vintage hospital files of patients who never checked out."
     ],
     "themes": [
-      "Smartphone, internet and AI-gone-wrong horror",
       "Road trip, hitchhiker and empty highway legends",
       "Rural folklore horror with scarecrow-style legends",
       "Fictional unexplained disappearances with an eerie twist",
@@ -973,10 +973,10 @@
       "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
       "Home-alone and babysitter horror with a final twist",
-      "Creepy dolls, toys and children's drawings"
+      "Creepy dolls, toys and children's drawings",
+      "Abandoned hospitals, schools and other forgotten places"
     ],
     "titles": [
-      "The Toll Booth That Counted Vanished Cars #Shorts",
       "I Found A Handwritten Ledger In My Lighthouse #Shorts",
       "The Antique Wall Safe That Whispered Secrets #Shorts",
       "There Was Someone Under My Mattress #Shorts",
@@ -1015,9 +1015,10 @@
       "The Wall Chute That Dropped Warm Clothes #Shorts",
       "My Weighted Blanket Started Breathing #Shorts",
       "There Was Someone Inside My Pet Tracker #Shorts",
-      "I Found Someone Inside My Vintage Dollhouse #Shorts"
+      "I Found Someone Inside My Vintage Dollhouse #Shorts",
+      "The Abandoned Ward That Still Logged New Patients #Shorts"
     ],
-    "count": 94
+    "count": 95
   },
   "ch6_universal_stories": {
     "topics": [
