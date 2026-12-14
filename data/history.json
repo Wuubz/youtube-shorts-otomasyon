@@ -926,10 +926,10 @@
       "Vintage Dollhouse Horror: An adult restorer finds red crayon drawings inside an antique dollhouse predicting a presence.",
       "Abandoned asylum: A night-shift archivist discovers vintage hospital files of patients who never checked out.",
       "Hotel ice machine: A guest discovers an ice dispenser dropping room keys and holding a living presence.",
-      "Door knocker in closet: A homeowner finds a brass door knocker mounted inside his wall that knocks back."
+      "Door knocker in closet: A homeowner finds a brass door knocker mounted inside his wall that knocks back.",
+      "Satellite SOS beacon: a solo camper receives emergency satellite alerts sent from his own device ID high up in the trees."
     ],
     "themes": [
-      "Fictional unexplained disappearances with an eerie twist",
       "Night-shift and lone-worker creepy encounters",
       "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
@@ -988,10 +988,10 @@
       "Creepy dolls, toys and children's drawings",
       "Abandoned hospitals, schools and other forgotten places",
       "Hotel, elevator and apartment building horror",
-      "Sounds in the dark: knocking, whispers and footsteps"
+      "Sounds in the dark: knocking, whispers and footsteps",
+      "Forest, camping and wilderness horror"
     ],
     "titles": [
-      "There Was Someone Under My Mattress #Shorts",
       "I Found An Antique Porcelain Bell In My Guestroom #Shorts",
       "Do Not Answer If The Toy Phone Calls Your Name #Shorts",
       "I Found A Rusted Medical Trolley In My Basement #Shorts",
@@ -1030,9 +1030,10 @@
       "I Found Someone Inside My Vintage Dollhouse #Shorts",
       "The Abandoned Ward That Still Logged New Patients #Shorts",
       "The Ice Machine That Dispensed Room Keys #Shorts",
-      "I Found A Heavy Brass Door Knocker In My Closet #Shorts"
+      "I Found A Heavy Brass Door Knocker In My Closet #Shorts",
+      "The Satellite Beacon That Pinged From Above #Shorts"
     ],
-    "count": 97
+    "count": 98
   },
   "ch6_universal_stories": {
     "topics": [
