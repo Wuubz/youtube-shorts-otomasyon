@@ -1,8 +1,8 @@
 {
   "ch1_cosmic_whatif": {
-    "updated": "2026-12-07",
-    "videos": 81,
-    "median_views": 25,
+    "updated": "2026-12-15",
+    "videos": 94,
+    "median_views": 24.5,
     "best": {
       "title": "The Light Speed Journey That Stopps Time",
       "views": 881
@@ -12,19 +12,19 @@
       "What Happens If Jupiter Disappears?",
       "This Moon Should Not Exist",
       "The Speeding Star That Escaped Galactic Death",
-      "Andromeda Is Secretly Already Colliding With Us"
+      "The Rogue World That Defies Its Sun"
     ],
     "losers": [
       "This Phantom Force Should Not Exist",
       "The Sun Is Secretly Shutting Down Forever",
-      "The Star That Vanished Without an Explosion",
-      "Earth's Core Is Secretly Younger Than Its Crust",
-      "Our Universe Is Secretly Inside A Black Hole"
+      "GPS Satellites Are Secretly Living In The Future",
+      "What Happens When Asteroid Debris Hits Mars?",
+      "The Phantom Stars That Vanished Instantly"
     ],
     "by_length": {
       "short": {
-        "videos": 62,
-        "median_views": 23.5
+        "videos": 75,
+        "median_views": 23
       },
       "long": {
         "videos": 19,
@@ -33,9 +33,9 @@
     }
   },
   "ch2_dark_history": {
-    "updated": "2026-12-07",
-    "videos": 81,
-    "median_views": 16,
+    "updated": "2026-12-15",
+    "videos": 94,
+    "median_views": 14.0,
     "best": {
       "title": "The King That Vanished in 2004 BC",
       "views": 299
@@ -51,24 +51,24 @@
       "The Empire That Vanished Overnight",
       "The Impossible 10-Foot Giant of Cardiff",
       "The Impossible 129 Lost Men of Franklin",
-      "The Darkest Scientific Lie in History",
-      "The Ghost Watchers That Guarded a Silent Coast for 3000 Years"
+      "The Secret Fleet That Vanished in 1453",
+      "1315 Mass Pit: Why Nobody Can Explain It"
     ],
     "by_length": {
       "short": {
-        "videos": 45,
-        "median_views": 14
+        "videos": 54,
+        "median_views": 13.5
       },
       "long": {
-        "videos": 36,
-        "median_views": 19.0
+        "videos": 40,
+        "median_views": 17.5
       }
     }
   },
   "ch3_dark_psychology": {
-    "updated": "2026-12-07",
-    "videos": 78,
-    "median_views": 73.5,
+    "updated": "2026-12-15",
+    "videos": 91,
+    "median_views": 74,
     "best": {
       "title": "Why Fleeing Awkward Tension Destroys Your Respect",
       "views": 1065
@@ -78,26 +78,26 @@
       "The Stoic Secret to Stopping Overthinking",
       "Why Agreeing With Everyone Destroys Respect",
       "3 Signs Someone Is Terrified of Negotiation",
-      "Why Crossing Your Arms Destroys Your First Impression"
+      "Why Bragging About Being Busy Destroys Respect"
     ],
     "losers": [
+      "The Stoic Secret to Unshakeable Authority",
       "Why Checking Your Phone When Alone Destroys Respect",
-      "Why Constant Nodding Makes People Lose Respect For You",
-      "Why Mirroring Your Partner Destroys Real Attraction",
-      "Why Buying Gifts For Your Date Destroys Your Respect",
-      "Why Answering Personal Questions Destroys Respect"
+      "Why Faking Empathy Destroys Real Power",
+      "Why Complaining About Fatigue Destroys Respect",
+      "Why Constant Nodding Makes People Lose Respect For You"
     ],
     "by_length": {
       "long": {
-        "videos": 78,
-        "median_views": 73.5
+        "videos": 91,
+        "median_views": 74
       }
     }
   },
   "ch4_epic_mythology": {
-    "updated": "2026-12-07",
-    "videos": 79,
-    "median_views": 28,
+    "updated": "2026-12-15",
+    "videos": 92,
+    "median_views": 22.5,
     "best": {
       "title": "The God Who Orchestrated His Own Death",
       "views": 1283
@@ -112,24 +112,24 @@
     "losers": [
       "How Freya Lost Her Sacred Collar",
       "The Secret Athena Took To The Grave",
-      "Apollo And The Frozen Chariot That Changed Everything",
-      "How Aphrodite Lost Her Immortal Power",
-      "When Hermes Met Tiamat In The Void"
+      "What Really Happened To Athena's Darkest Gift",
+      "Susanoo And The Sacred Blade That Changed Everything",
+      "How Zeus Lost His Mortal Bride"
     ],
     "by_length": {
       "short": {
-        "videos": 15,
-        "median_views": 21
+        "videos": 16,
+        "median_views": 22.0
       },
       "long": {
-        "videos": 64,
-        "median_views": 30.0
+        "videos": 76,
+        "median_views": 22.5
       }
     }
   },
   "ch5_midnight_horror": {
-    "updated": "2026-12-07",
-    "videos": 79,
+    "updated": "2026-12-15",
+    "videos": 93,
     "median_views": 10,
     "best": {
       "title": "There Was Someone Under My Mattress",
@@ -151,19 +151,19 @@
     ],
     "by_length": {
       "short": {
-        "videos": 61,
-        "median_views": 11
+        "videos": 74,
+        "median_views": 10.5
       },
       "long": {
-        "videos": 18,
-        "median_views": 8.0
+        "videos": 19,
+        "median_views": 8
       }
     }
   },
   "ch6_universal_stories": {
-    "updated": "2026-12-07",
-    "videos": 76,
-    "median_views": 2.0,
+    "updated": "2026-12-15",
+    "videos": 82,
+    "median_views": 1.0,
     "best": {
       "title": "He Saved This Pup... Years Later It Saved Him",
       "views": 602
@@ -188,8 +188,8 @@
         "median_views": 0
       },
       "long": {
-        "videos": 75,
-        "median_views": 2
+        "videos": 81,
+        "median_views": 1
       }
     }
   }
