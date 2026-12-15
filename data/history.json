@@ -935,10 +935,10 @@
       "Abandoned asylum: A night-shift archivist discovers vintage hospital files of patients who never checked out.",
       "Hotel ice machine: A guest discovers an ice dispenser dropping room keys and holding a living presence.",
       "Door knocker in closet: A homeowner finds a brass door knocker mounted inside his wall that knocks back.",
-      "Satellite SOS beacon: a solo camper receives emergency satellite alerts sent from his own device ID high up in the trees."
+      "Satellite SOS beacon: a solo camper receives emergency satellite alerts sent from his own device ID high up in the trees.",
+      "The antique dressing mirror reflects a room that is slightly different from the real location."
     ],
     "themes": [
-      "Night-shift and lone-worker creepy encounters",
       "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
       "Home-alone and babysitter horror with a final twist",
@@ -997,10 +997,10 @@
       "Abandoned hospitals, schools and other forgotten places",
       "Hotel, elevator and apartment building horror",
       "Sounds in the dark: knocking, whispers and footsteps",
-      "Forest, camping and wilderness horror"
+      "Forest, camping and wilderness horror",
+      "Doppelgangers and mirror horror"
     ],
     "titles": [
-      "I Found An Antique Porcelain Bell In My Guestroom #Shorts",
       "Do Not Answer If The Toy Phone Calls Your Name #Shorts",
       "I Found A Rusted Medical Trolley In My Basement #Shorts",
       "There Was Someone On Floor Twelve #Shorts",
@@ -1039,9 +1039,10 @@
       "The Abandoned Ward That Still Logged New Patients #Shorts",
       "The Ice Machine That Dispensed Room Keys #Shorts",
       "I Found A Heavy Brass Door Knocker In My Closet #Shorts",
-      "The Satellite Beacon That Pinged From Above #Shorts"
+      "The Satellite Beacon That Pinged From Above #Shorts",
+      "The Antique Mirror That Reflects Another Room #Shorts"
     ],
-    "count": 98
+    "count": 99
   },
   "ch6_universal_stories": {
     "topics": [
