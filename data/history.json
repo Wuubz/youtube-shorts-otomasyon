@@ -940,10 +940,10 @@
       "Hotel ice machine: A guest discovers an ice dispenser dropping room keys and holding a living presence.",
       "Door knocker in closet: A homeowner finds a brass door knocker mounted inside his wall that knocks back.",
       "Satellite SOS beacon: a solo camper receives emergency satellite alerts sent from his own device ID high up in the trees.",
-      "The antique dressing mirror reflects a room that is slightly different from the real location."
+      "The antique dressing mirror reflects a room that is slightly different from the real location.",
+      "Unplugged rotary telephone: an adult homeowner answers a midnight call on a wire-less phone that describes his room."
     ],
     "themes": [
-      "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
       "Home-alone and babysitter horror with a final twist",
       "Creepy dolls, toys and children's drawings",
@@ -1002,10 +1002,10 @@
       "Hotel, elevator and apartment building horror",
       "Sounds in the dark: knocking, whispers and footsteps",
       "Forest, camping and wilderness horror",
-      "Doppelgangers and mirror horror"
+      "Doppelgangers and mirror horror",
+      "Urban legends and unsettling phone calls"
     ],
     "titles": [
-      "Do Not Answer If The Toy Phone Calls Your Name #Shorts",
       "I Found A Rusted Medical Trolley In My Basement #Shorts",
       "There Was Someone On Floor Twelve #Shorts",
       "There Was Someone Whispering Through My Hearing Aid #Shorts",
@@ -1044,9 +1044,10 @@
       "The Ice Machine That Dispensed Room Keys #Shorts",
       "I Found A Heavy Brass Door Knocker In My Closet #Shorts",
       "The Satellite Beacon That Pinged From Above #Shorts",
-      "The Antique Mirror That Reflects Another Room #Shorts"
+      "The Antique Mirror That Reflects Another Room #Shorts",
+      "I Found An Unplugged Phone In My Basement #Shorts"
     ],
-    "count": 99
+    "count": 100
   },
   "ch6_universal_stories": {
     "topics": [
