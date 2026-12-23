@@ -1025,10 +1025,10 @@
       "Apartment building elevator: A resident discovers that pressing the button for floor thirteen leads to an alternate reality.",
       "An antique floor lamp in my bedroom begins to mimic the exact rhythm of my breathing while I sleep.",
       "A solo hiker discovers his own voice calling from a deep cavern in the forest.",
-      "Silver compact mirror: an antique restorer's reflection blinks independently and points into the darkness behind him."
+      "Silver compact mirror: an antique restorer's reflection blinks independently and points into the darkness behind him.",
+      "Night-shift telephone switchboard: an operator answers a midnight call from an abandoned office building."
     ],
     "themes": [
-      "A haunted house and something living inside the walls",
       "Sleep paralysis and nightmare creatures",
       "Home-alone and babysitter horror with a final twist",
       "Creepy dolls, toys and children's drawings",
@@ -1087,10 +1087,10 @@
       "Hotel, elevator and apartment building horror",
       "Sounds in the dark: knocking, whispers and footsteps",
       "Forest, camping and wilderness horror",
-      "Doppelgangers and mirror horror"
+      "Doppelgangers and mirror horror",
+      "Urban legends and unsettling phone calls"
     ],
     "titles": [
-      "The Porcelain Doll That Blinked Its Glass Eyes #Shorts",
       "The Surgical Ledger That Logged Future Operations #Shorts",
       "The Deadbolt That Locked From Inside #Shorts",
       "The Radiator That Knocked Back #Shorts",
@@ -1129,9 +1129,10 @@
       "There Was Someone On Floor Thirteen #Shorts",
       "I Found A Breathing Floor Lamp In My Bedroom #Shorts",
       "Do Not Answer If The Forest Echo Calls #Shorts",
-      "The Silver Compact That Blinked First #Shorts"
+      "The Silver Compact That Blinked First #Shorts",
+      "There Was Someone On The Line #Shorts"
     ],
-    "count": 116
+    "count": 117
   },
   "ch6_universal_stories": {
     "topics": [
