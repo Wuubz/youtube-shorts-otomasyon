@@ -1035,10 +1035,10 @@
       "A solo hiker discovers his own voice calling from a deep cavern in the forest.",
       "Silver compact mirror: an antique restorer's reflection blinks independently and points into the darkness behind him.",
       "Night-shift telephone switchboard: an operator answers a midnight call from an abandoned office building.",
-      "Antique metronome: A homeowner finds a dusty attic metronome that ticks forward and tracks his movement."
+      "Antique metronome: A homeowner finds a dusty attic metronome that ticks forward and tracks his movement.",
+      "Vinyl record player: an antique turntable plays audio recorded five seconds into the future."
     ],
     "themes": [
-      "Home-alone and babysitter horror with a final twist",
       "Creepy dolls, toys and children's drawings",
       "Abandoned hospitals, schools and other forgotten places",
       "Hotel, elevator and apartment building horror",
@@ -1097,10 +1097,10 @@
       "Forest, camping and wilderness horror",
       "Doppelgangers and mirror horror",
       "Urban legends and unsettling phone calls",
-      "Cursed objects and haunted antiques"
+      "Cursed objects and haunted antiques",
+      "Time loops and glitches in reality"
     ],
     "titles": [
-      "The Deadbolt That Locked From Inside #Shorts",
       "The Radiator That Knocked Back #Shorts",
       "I Found A Sealed Box In My Campfire #Shorts",
       "Do Not Answer If The Glass Calls Your Name #Shorts",
@@ -1139,9 +1139,10 @@
       "Do Not Answer If The Forest Echo Calls #Shorts",
       "The Silver Compact That Blinked First #Shorts",
       "There Was Someone On The Line #Shorts",
-      "I Found An Old Metronome In My Attic #Shorts"
+      "I Found An Old Metronome In My Attic #Shorts",
+      "I Found A Brass Record Player In My Attic #Shorts"
     ],
-    "count": 118
+    "count": 119
   },
   "ch6_universal_stories": {
     "topics": [
