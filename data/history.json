@@ -807,10 +807,10 @@
       "Anubis: The Egyptian jackal god sacrificed his own shadow to seal a gateway that threatened the underworld.",
       "Thor faces the terrifying Norse frost yokai in an ice-bound frozen forest.",
       "Artemis: The tragic myth of Actaeon turned into a stag after accidentally viewing the goddess bathing.",
-      "Hel: The Norse prophecy of Naglfar, the monstrous warship forged from dead nails for Ragnarok."
+      "Hel: The Norse prophecy of Naglfar, the monstrous warship forged from dead nails for Ragnarok.",
+      "Hermes: How the Greek trickster god lulled the hundred-eyed monster Argus to sleep to free Io."
     ],
     "themes": [
-      "Titans versus gods and epic divine battles",
       "Egyptian gods and the journey through the afterlife",
       "Cursed objects, prophecies and unavoidable fate",
       "Japanese yokai and wandering spirits",
@@ -869,10 +869,10 @@
       "Cursed objects, prophecies and unavoidable fate",
       "Japanese yokai and wandering spirits",
       "Little-known myths and obscure gods most people have never heard of",
-      "Norse gods and the prophecy of Ragnarok"
+      "Norse gods and the prophecy of Ragnarok",
+      "Tricksters: Loki, Hermes, Anansi and Coyote"
     ],
     "titles": [
-      "Set's Forbidden Bargain #Shorts",
       "Odin And The Spirit Realm That Changed Everything #Shorts",
       "Dionysus Never Forgave Lycurgus #Shorts",
       "What Really Happened To The Valkyries' Weapons #Shorts",
@@ -911,9 +911,10 @@
       "What Really Happened To Anubis's Lost Shadow #Shorts",
       "When Thor Met The Frozen Yokai #Shorts",
       "Artemis Never Forgave Actaeon #Shorts",
-      "The Night Hel Unleashed Naglfar #Shorts"
+      "The Night Hel Unleashed Naglfar #Shorts",
+      "The Night Hermes Tricked The Hundred Eyed Monster #Shorts"
     ],
-    "count": 118
+    "count": 119
   },
   "ch5_midnight_horror": {
     "topics": [
