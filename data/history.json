@@ -1040,10 +1040,10 @@
       "Silver compact mirror: an antique restorer's reflection blinks independently and points into the darkness behind him.",
       "Night-shift telephone switchboard: an operator answers a midnight call from an abandoned office building.",
       "Antique metronome: A homeowner finds a dusty attic metronome that ticks forward and tracks his movement.",
-      "Vinyl record player: an antique turntable plays audio recorded five seconds into the future."
+      "Vinyl record player: an antique turntable plays audio recorded five seconds into the future.",
+      "Audio transcription AI app: a software developer's smartphone transcribes spooky unseen speech in silent rooms."
     ],
     "themes": [
-      "Creepy dolls, toys and children's drawings",
       "Abandoned hospitals, schools and other forgotten places",
       "Hotel, elevator and apartment building horror",
       "Sounds in the dark: knocking, whispers and footsteps",
@@ -1102,10 +1102,10 @@
       "Doppelgangers and mirror horror",
       "Urban legends and unsettling phone calls",
       "Cursed objects and haunted antiques",
-      "Time loops and glitches in reality"
+      "Time loops and glitches in reality",
+      "Smartphone, internet and AI-gone-wrong horror"
     ],
     "titles": [
-      "The Radiator That Knocked Back #Shorts",
       "I Found A Sealed Box In My Campfire #Shorts",
       "Do Not Answer If The Glass Calls Your Name #Shorts",
       "The Antique Switchboard That Called From Room Zero #Shorts",
@@ -1144,9 +1144,10 @@
       "The Silver Compact That Blinked First #Shorts",
       "There Was Someone On The Line #Shorts",
       "I Found An Old Metronome In My Attic #Shorts",
-      "I Found A Brass Record Player In My Attic #Shorts"
+      "I Found A Brass Record Player In My Attic #Shorts",
+      "The Caption App That Transcribed Silence #Shorts"
     ],
-    "count": 119
+    "count": 120
   },
   "ch6_universal_stories": {
     "topics": [
