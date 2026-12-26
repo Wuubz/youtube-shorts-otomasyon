@@ -125,10 +125,10 @@
       "Voyager 1 plasma hum: the distant probe detected a continuous interstellar sound wave vibrating across empty space.",
       "Sirius B: The intense gravitational field of this white dwarf physically slows down time itself near its surface.",
       "Cosmic Dawn 21cm Anomaly: Early universe hydrogen gas was unexpectedly frozen twice as cold as physics predicted.",
-      "Black hole AT2018hyz: A black hole unexpectedly regurgitated plasma three years after tearing apart a star."
+      "Black hole AT2018hyz: A black hole unexpectedly regurgitated plasma three years after tearing apart a star.",
+      "Canis Major Dwarf Galaxy: The nearest galaxy to Earth is currently being cannibalized inside the Milky Way."
     ],
     "themes": [
-      "What if humans lived on, or travelled through, an extreme world or a wormhole",
       "Exoplanets and the search for alien life",
       "Voyager probes, lonely spacecraft and humanity's farthest explorers",
       "Time dilation, relativity and light-speed thought experiments",
@@ -187,10 +187,10 @@
       "Voyager probes, lonely spacecraft and humanity's farthest explorers",
       "Time dilation, relativity and light-speed thought experiments",
       "The Big Bang, the early universe and the cosmic microwave background",
-      "Black holes and their strange physics"
+      "Black holes and their strange physics",
+      "Galaxy collisions, the Milky Way and the Local Group"
     ],
     "titles": [
-      "This Voyager Computer Should Not Exist #Shorts",
       "GPS Satellites Are Secretly Living In The Future #Shorts",
       "The Big Bang Echo Is Secretly Pointing At Us #Shorts",
       "A Rogue Black Hole Is Secretly Building Stars #Shorts",
@@ -229,9 +229,10 @@
       "This Interstellar Sound Should Not Exist #Shorts",
       "This Time-Warped Star Should Not Exist #Shorts",
       "What Happens If Space Was Colder Than Physics? #Shorts",
-      "Black Hole AT2018hyz Is Secretly Belching Matter #Shorts"
+      "Black Hole AT2018hyz Is Secretly Belching Matter #Shorts",
+      "This Dwarf Galaxy Should Not Exist #Shorts"
     ],
-    "count": 125
+    "count": 126
   },
   "ch2_dark_history": {
     "topics": [
