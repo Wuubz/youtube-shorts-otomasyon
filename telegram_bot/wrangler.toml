@@ -3,8 +3,9 @@ main = "worker.js"
 compatibility_date = "2026-10-01"
 
 [triggers]
-# 5 dakikada bir: zamanlanmış videoların "yayında" bildirimi · 21:00 UTC (00:00 TSİ): günlük özet ve sayaç sıfırlama
-crons = ["*/5 * * * *", "0 21 * * *"]
+# Sistem 27 Aralık 2026'da durduruldu: zamanlanmış tetikleyici yok (üretim başlatma, günlük özet, "yayında" bildirimi).
+# Yeniden açmak için: crons = ["*/5 * * * *", "0 21 * * *"]
+crons = []
 
 [ai]
 binding = "AI"
