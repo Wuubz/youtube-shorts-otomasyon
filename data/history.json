@@ -126,10 +126,10 @@
       "Sirius B: The intense gravitational field of this white dwarf physically slows down time itself near its surface.",
       "Cosmic Dawn 21cm Anomaly: Early universe hydrogen gas was unexpectedly frozen twice as cold as physics predicted.",
       "Black hole AT2018hyz: A black hole unexpectedly regurgitated plasma three years after tearing apart a star.",
-      "Canis Major Dwarf Galaxy: The nearest galaxy to Earth is currently being cannibalized inside the Milky Way."
+      "Canis Major Dwarf Galaxy: The nearest galaxy to Earth is currently being cannibalized inside the Milky Way.",
+      "PSR J0901-4046: A dead pulsar emitting radio pulses inside the cosmic graveyard defies stellar physics."
     ],
     "themes": [
-      "Exoplanets and the search for alien life",
       "Voyager probes, lonely spacecraft and humanity's farthest explorers",
       "Time dilation, relativity and light-speed thought experiments",
       "The Big Bang, the early universe and the cosmic microwave background",
@@ -188,10 +188,10 @@
       "Time dilation, relativity and light-speed thought experiments",
       "The Big Bang, the early universe and the cosmic microwave background",
       "Black holes and their strange physics",
-      "Galaxy collisions, the Milky Way and the Local Group"
+      "Galaxy collisions, the Milky Way and the Local Group",
+      "Neutron stars, pulsars and magnetars"
     ],
     "titles": [
-      "GPS Satellites Are Secretly Living In The Future #Shorts",
       "The Big Bang Echo Is Secretly Pointing At Us #Shorts",
       "A Rogue Black Hole Is Secretly Building Stars #Shorts",
       "What Happens If The Magellanic Cloud Hits Us? #Shorts",
@@ -230,9 +230,10 @@
       "This Time-Warped Star Should Not Exist #Shorts",
       "What Happens If Space Was Colder Than Physics? #Shorts",
       "Black Hole AT2018hyz Is Secretly Belching Matter #Shorts",
-      "This Dwarf Galaxy Should Not Exist #Shorts"
+      "This Dwarf Galaxy Should Not Exist #Shorts",
+      "This Dead Pulsar Should Not Exist #Shorts"
     ],
-    "count": 126
+    "count": 127
   },
   "ch2_dark_history": {
     "topics": [
